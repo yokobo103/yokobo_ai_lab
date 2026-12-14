@@ -1,6 +1,7 @@
 [
   {
     "id": "20261127-nyabit-car-part2",
+    "logNumber": 48,
     "title": "ニャビットカー後編｜スマホを載せたら、車が進まなくなった",
     "summary": "前にスマホを載せたらタイヤが滑ったニャビットカーが、載せ方を変え、最後は積み木をよけてぬいぐるみのところまで走った。",
     "author": "dr-yokobo",
@@ -11,10 +12,9 @@
     "categories": [
       "AIしくみあそび"
     ],
-    "status": "draft",
+    "status": "public",
     "pinned": false,
-    "weeklyPickup": false,
-    "archivePickup": false,
+    "logCategory": "開発ログ",
     "tags": [
       "ニャビットカー",
       "ロボットカー",
@@ -43,7 +43,8 @@
       }
     ],
     "createdAt": "2026-11-27T00:00:00.000+09:00",
-    "updatedAt": "2026-11-27T08:35:25.939Z"
+    "publishedAt": "2026-12-14T10:41:54.509Z",
+    "updatedAt": "2026-12-14T10:41:54.509Z"
   },
   {
     "id": "20261115-nyabit-car",
