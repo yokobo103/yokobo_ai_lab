@@ -1,5 +1,36 @@
 [
   {
+    "archiveNo": 17,
+    "title": "NMRって何を見てる？",
+    "category": "tool",
+    "summary": "化学シフト・積分・カップリングを触って学ぶ学習ツール。演習編・原理編・装置編つき。",
+    "tags": [
+      "NMR",
+      "化学シフト",
+      "カップリング",
+      "学習ツール"
+    ],
+    "playUrl": "https://yokobo103.github.io/nmr-playground/",
+    "status": "live",
+    "featured": false,
+    "addedAt": "2026-12-18"
+  },
+  {
+    "archiveNo": 16,
+    "title": "旅マップ（MSシリーズ）",
+    "category": "tool",
+    "summary": "分離×イオン化×質量分離の組み合わせで「〇〇MSって結局なんなん？」に答える学習ツール。1個の分子目線で旅する7路線と原理の部屋。",
+    "tags": [
+      "MS",
+      "質量分析",
+      "学習ツール"
+    ],
+    "playUrl": "https://yokobo103.github.io/ms-journey-map/",
+    "status": "live",
+    "featured": false,
+    "addedAt": "2026-12-18"
+  },
+  {
     "archiveNo": 15,
     "title": "楽しい錠剤づくりゲーム",
     "category": "game",
