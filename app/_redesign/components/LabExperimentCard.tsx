@@ -1,33 +1,20 @@
 import type { LabExperiment } from "../data/labExperiments";
 import { getExperimentLogHref, getRelatedLogSlugs } from "../data/experimentRelations";
-import { getInterestAreas, labInterestAreas } from "../data/labExperiments";
 
 type LabExperimentCardProps = {
   experiment: LabExperiment;
-  badge?: "新着" | "注目";
+  size?: "learning" | "compact";
 };
 
-export function LabExperimentCard({ experiment, badge }: LabExperimentCardProps) {
+export function LabExperimentCard({ experiment, size = "compact" }: LabExperimentCardProps) {
   const logCount = getRelatedLogSlugs(experiment.id).length;
-  const areas = getInterestAreas(experiment)
-    .flatMap((id) => {
-      const area = labInterestAreas.find((item) => item.id === id);
-      return area ? [area.label] : [];
-    })
-    .slice(0, 2);
 
   return (
-    <article className="lab-exhibit-card">
+    <article className={`lab-exhibit-card lab-exhibit-card--${size}`}>
       <div className="lab-exhibit-card__image" aria-hidden="true">
         <img src={experiment.image} alt="" />
-        {badge ? <span className={`lab-exhibit-card__badge${badge === "注目" ? " is-featured" : ""}`}>{badge}</span> : null}
       </div>
       <div className="lab-exhibit-card__body">
-        {areas.length > 0 ? (
-          <div className="lab-exhibit-card__areas" aria-label="展示エリア">
-            {areas.map((area) => <span key={area}>{area}</span>)}
-          </div>
-        ) : null}
         <h3 className="lab-exhibit-card__title">
           <a href={experiment.href} target="_blank" rel="noreferrer">{experiment.title}</a>
         </h3>
