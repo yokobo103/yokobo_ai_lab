@@ -27,9 +27,9 @@ export const metadata: Metadata = {
 
 export default function ExperimentsPage() {
   return (
-    <>
+    <div className="lab-page-shell">
       <Header variant="light" showNav />
       <LabExperimentPage />
-    </>
+    </div>
   );
 }
