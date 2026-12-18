@@ -2,17 +2,35 @@
 
 import { useMemo, useState } from "react";
 import { assets } from "../data/assets";
-import { labInterestAreas, labExperiments, matchesInterestArea } from "../data/labExperiments";
+import { labExperiments } from "../data/labExperiments";
 import { LabExperimentCard } from "./LabExperimentCard";
 import type { CSSProperties } from "react";
 
-const recentExperiments = [...labExperiments]
-  .sort((a, b) => (b.addedAt ?? "").localeCompare(a.addedAt ?? ""))
-  .slice(0, 3);
-const spotlightIds = new Set([
-  ...recentExperiments.map((experiment) => experiment.id),
-  ...labExperiments.filter((experiment) => experiment.featured).map((experiment) => experiment.id),
-]);
+const exhibitShelves = [
+  {
+    id: "learn",
+    title: "学ぶ装置",
+    description: "科学のしくみを、触って試して学ぼう。",
+    experimentIds: ["DEST-017", "DEST-016", "DEST-015", "DEST-013"],
+    size: "learning" as const,
+  },
+  {
+    id: "play",
+    title: "遊ぶ装置",
+    description: "操作して、試して、ゴールを目指そう。",
+    experimentIds: ["DEST-014", "DEST-010", "DEST-008", "DEST-009", "DEST-004", "DEST-002", "DEST-001", "DEST-006"],
+    size: "compact" as const,
+  },
+  {
+    id: "explore",
+    title: "眺める・試す装置",
+    description: "世界を歩いたり、ラボの道具を試したり。",
+    experimentIds: ["DEST-011", "DEST-012", "DEST-005", "DEST-003", "DEST-007"],
+    size: "compact" as const,
+  },
+] as const;
+
+const experimentsById = new Map(labExperiments.map((experiment) => [experiment.id, experiment]));
 const deviceCount = labExperiments.length;
 const particles = Array.from({ length: 18 }, (_, index) => index);
 
@@ -31,16 +49,16 @@ function LabEmptyState() {
 }
 
 export function LabExperimentPage() {
-  const [activeArea, setActiveArea] = useState("all");
-  const activeAreaInfo = labInterestAreas.find((area) => area.id === activeArea) ?? labInterestAreas[0];
-  const visibleExperiments = useMemo(
-    () =>
-      labExperiments.filter((experiment) =>
-        activeArea === "all" ? !spotlightIds.has(experiment.id) : matchesInterestArea(experiment, activeArea),
-      ),
-    [activeArea],
+  const shelfExperiments = useMemo(
+    () => exhibitShelves.map((shelf) => ({
+      ...shelf,
+      experiments: shelf.experimentIds.flatMap((id) => {
+        const experiment = experimentsById.get(id);
+        return experiment ? [experiment] : [];
+      }),
+    })),
+    [],
   );
-  const spotlightExperiments = labExperiments.filter((experiment) => spotlightIds.has(experiment.id));
 
   return (
     <div className="lab-page">
@@ -88,64 +106,27 @@ export function LabExperimentPage() {
           </div>
         </section>
 
-        <section className="lab-showcase" aria-labelledby="lab-showcase-title">
-          <div className="lab-section-heading">
-            <img src={assets.characters.drYokobo} alt="" aria-hidden="true" />
-            <div>
-              <p>Dr.よこぼの案内</p>
-              <h2 id="lab-showcase-title">新着・注目の展示</h2>
+        {shelfExperiments.map((shelf) => (
+          <section
+            key={shelf.id}
+            className={`lab-exhibit-shelf lab-exhibit-shelf--${shelf.size}`}
+            aria-labelledby={`lab-shelf-${shelf.id}`}
+          >
+            <div className="lab-section-heading lab-exhibit-shelf__heading">
+              <div>
+                <h2 id={`lab-shelf-${shelf.id}`}>{shelf.title}</h2>
+                <p>{shelf.description}</p>
+              </div>
             </div>
-          </div>
-          <div className="lab-exhibit-grid lab-exhibit-grid--spotlight">
-            {spotlightExperiments.map((experiment) => (
-              <LabExperimentCard
-                key={experiment.id}
-                experiment={experiment}
-                badge={experiment.featured && !recentExperiments.some((recent) => recent.id === experiment.id) ? "注目" : "新着"}
-              />
-            ))}
-          </div>
-        </section>
-
-        <section className="lab-discovery" aria-labelledby="lab-discovery-title">
-          <div className="lab-section-heading lab-section-heading--discovery">
-            <div>
-              <p>どんな体験をしたい？</p>
-              <h2 id="lab-discovery-title">興味から展示を探す</h2>
-            </div>
-          </div>
-          <div className="lab-categories" role="group" aria-label="展示エリアを選ぶ">
-            {labInterestAreas.map((area) => {
-              const count = area.id === "all"
-                ? labExperiments.length
-                : labExperiments.filter((experiment) => matchesInterestArea(experiment, area.id)).length;
-              return (
-                <button
-                  key={area.id}
-                  className={area.id === activeArea ? "is-active" : ""}
-                  type="button"
-                  aria-pressed={area.id === activeArea}
-                  onClick={() => setActiveArea(area.id)}
-                >
-                  <span>{area.label}</span>
-                  <small>{count}</small>
-                </button>
-              );
-            })}
-          </div>
-          <div className="lab-discovery__heading">
-            <h3>{activeAreaInfo.id === "all" ? "展示装置をすべて見る" : activeAreaInfo.label}</h3>
-            <p>{activeAreaInfo.description}</p>
-          </div>
-          {visibleExperiments.length === 0 ? <LabEmptyState /> : null}
-          {visibleExperiments.length > 0 ? (
-            <div className="lab-exhibit-grid" aria-live="polite">
-              {visibleExperiments.map((experiment) => (
-                <LabExperimentCard key={experiment.id} experiment={experiment} />
-              ))}
-            </div>
-          ) : null}
-        </section>
+            {shelf.experiments.length > 0 ? (
+              <div className={`lab-exhibit-grid lab-exhibit-grid--${shelf.size}`}>
+                {shelf.experiments.map((experiment) => (
+                  <LabExperimentCard key={experiment.id} experiment={experiment} size={shelf.size} />
+                ))}
+              </div>
+            ) : <LabEmptyState />}
+          </section>
+        ))}
       </main>
     </div>
   );
