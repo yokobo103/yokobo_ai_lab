@@ -13,7 +13,8 @@
     "playUrl": "https://yokobo103.github.io/nmr-playground/",
     "status": "live",
     "featured": false,
-    "addedAt": "2026-12-18"
+    "addedAt": "2026-12-18",
+    "thumbnail": "/uploads/nmr-playground/thumbnail.webp"
   },
   {
     "archiveNo": 16,
@@ -28,7 +29,8 @@
     "playUrl": "https://yokobo103.github.io/ms-journey-map/",
     "status": "live",
     "featured": false,
-    "addedAt": "2026-12-18"
+    "addedAt": "2026-12-18",
+    "thumbnail": "/uploads/ms-journey-map/thumbnail.webp"
   },
   {
     "archiveNo": 15,
