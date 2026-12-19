@@ -3,7 +3,7 @@
     "archiveNo": 17,
     "title": "NMRって何を見てる？",
     "category": "tool",
-    "summary": "化学シフト・積分・カップリングを触って学ぶ学習ツール。演習編・原理編・装置編つき。",
+    "summary": "NMRスペクトルから化学シフト・積分・カップリングを学ぶ。",
     "tags": [
       "NMR",
       "化学シフト",
@@ -20,7 +20,7 @@
     "archiveNo": 16,
     "title": "旅マップ（MSシリーズ）",
     "category": "tool",
-    "summary": "分離×イオン化×質量分離の組み合わせで「〇〇MSって結局なんなん？」に答える学習ツール。1個の分子目線で旅する7路線と原理の部屋。",
+    "summary": "分離・イオン化・質量分離を組み合わせた、7つのMSの旅。",
     "tags": [
       "MS",
       "質量分析",
@@ -36,7 +36,7 @@
     "archiveNo": 15,
     "title": "楽しい錠剤づくりゲーム",
     "category": "game",
-    "summary": "予備混合から最終QCまで全工程を遊んで学ぶ製剤ゲーム。粉のパスポートとトラブル図鑑で失敗の理由がたどれる。",
+    "summary": "原料の混合から品質検査まで、錠剤づくりをゲームで体験。",
     "thumbnail": "/uploads/20261116-tablet-game/experiment-ogp.webp",
     "labThumbnail": "/uploads/20261116-tablet-game/keyvisual.webp",
     "tags": [
@@ -57,7 +57,7 @@
     "archiveNo": 14,
     "title": "翼竜グライダー",
     "category": "game",
-    "summary": "左右だけで操る翼竜の滑空ゲーム。上昇気流に乗って、恐竜の歩く平原をどこまで飛べるか。",
+    "summary": "上昇気流に乗って飛ぶ、翼竜の滑空ゲーム。",
     "labThumbnail": "/uploads/20261006-pterosaur-glider/experiment-ogp.webp",
     "tags": [
       "翼竜",
@@ -81,7 +81,7 @@
     "archiveNo": 13,
     "title": "なぞって！きょうりゅうはっくつたい",
     "category": "game",
-    "summary": "ひらがなやカタカナをなぞってホネを集め、正体を伏せた6体の恐竜を発掘する学習ゲーム。",
+    "summary": "文字をなぞり骨を集めて、6種類の恐竜を発掘する。",
     "labThumbnail": "/uploads/20260910-nazotte-dinosaur/experiment-ogp.webp",
     "tags": [
       "ひらがな",
@@ -105,7 +105,7 @@
     "archiveNo": 12,
     "title": "DEEP LENS",
     "category": "prototype",
-    "summary": "地球を回し、地質年代を越えて、生命のいた世界へ旅するインタラクティブ地球儀。",
+    "summary": "地球を回し、地質年代を越えて生命の世界をめぐる。",
     "labThumbnail": "https://yokobo103.github.io/deep_lens/ogp.jpg",
     "tags": [
       "Deep Lens",
@@ -126,7 +126,7 @@
     "archiveNo": 11,
     "title": "EARTH LENS",
     "category": "prototype",
-    "summary": "複数のLensを重ね、地形・資源・物流・人間活動が交差する場所を探すインタラクティブ3D地球儀。",
+    "summary": "地形・資源・物流のレンズを重ね、地球の関係を探る。",
     "thumbnail": "/uploads/20260902-earth-lens/thumbnail.webp",
     "tags": [
       "CesiumJS",
@@ -150,7 +150,7 @@
     "archiveNo": 10,
     "title": "よこぼのピタゴラチャレンジ",
     "category": "game",
-    "summary": "板やドミノを置いて、玉をゴールのカゴまで運ぶ物理パズル。全20コース。",
+    "summary": "板やドミノで玉を導く、全20コースの物理パズル。",
     "thumbnail": "/uploads/20260809-pitagoran-prototype/thumbnail.webp",
     "tags": [
       "パズル",
@@ -173,7 +173,7 @@
     "archiveNo": 8,
     "title": "コロコロニャビット",
     "category": "game",
-    "summary": "スマホを傾けてニャビットを転がし、コインを集めながらゴールを目指すモーションセンサー対応ゲーム。",
+    "summary": "ニャビットを転がし、コインを集めてゴールを目指す。",
     "thumbnail": "/uploads/20260630-korokoro-nyabitto-public-draft/thumbnail.webp",
     "tags": [
       "コロコロニャビット",
@@ -199,7 +199,7 @@
     "archiveNo": 6,
     "title": "よこぼ オープンワールド（Fable製）",
     "category": "3d-ar",
-    "summary": "雑なプロンプトから一気に立ち上がった、自由に歩ける3D世界モデル実験。",
+    "summary": "歩き回って探検する、AI生成の3Dワールド。",
     "thumbnail": "/uploads/20260618-claude-fable-open-world/thumbnail-3.webp",
     "tags": [
       "Claude Fable",
@@ -219,7 +219,7 @@
     "archiveNo": 5,
     "title": "3Dボクセル研究施設ワールド",
     "category": "3d-ar",
-    "summary": "ローポリの研究施設を歩いて探検する、RPG風3Dワールド。",
+    "summary": "ローポリの研究施設を歩いて探検する。",
     "thumbnail": "/uploads/20260530-rpg-style-3d-research-facility/thumbnail-0.webp",
     "tags": [
       "Three.js",
@@ -239,7 +239,7 @@
     "archiveNo": 9,
     "title": "1MB HTMLゲーム",
     "category": "game",
-    "summary": "CraftNovaの1MB・HTML単体制約に合わせて作った、低容量ブラウザゲーム実験の成果物。",
+    "summary": "1MB制限でつくった、HTML単体のブラウザゲーム。",
     "thumbnail": "/uploads/03cdcc5a-6c54-4fff-842d-1ef2bbddf055/thumbnail-8006ec2d-8473-44eb-85b2-94d74436bf41.webp",
     "tags": [
       "1MB",
@@ -260,7 +260,7 @@
     "archiveNo": 4,
     "title": "よこぼラボファイターズ",
     "category": "game",
-    "summary": "Dr.よこぼたちが研究室で激突。失敗を重ねて完成した格闘ゲーム実験。",
+    "summary": "Dr.よこぼたちの格闘ゲーム。開発の工夫も読める。",
     "thumbnail": "/uploads/20260522-lab-fighters/thumbnail-11.webp",
     "tags": [
       "格闘ゲーム",
@@ -280,7 +280,7 @@
     "archiveNo": 3,
     "title": "リアルタイム翻訳アプリ（GPT）",
     "category": "tool",
-    "summary": "ことばの壁を越える未来道具、「ほんやくコンニャク」の試作品。",
+    "summary": "音声をリアルタイム翻訳する、ほんやくコンニャクの試作。",
     "thumbnail": "/uploads/2b237510-0f6c-4d24-bf2c-77ab0b07869d/thumbnail-6791fa5c-5d9f-4688-b4ff-d791b3c25e6b.webp",
     "tags": [
       "GPT",
@@ -300,7 +300,7 @@
     "archiveNo": 7,
     "title": "AI-Lab-Site（旧サイト + ARデモ集）",
     "category": "web",
-    "summary": "よこぼのAIラボ旧サイトと、これまでに作ったARデモを集めたWebアーカイブ。",
+    "summary": "旧ラボサイトとARデモを集めたWebアーカイブ。",
     "thumbnail": "/uploads/f5e0a374-44e9-4f89-beec-b53e62bc9a1f/thumbnail-aa655919-7cf9-4611-ad3c-177728cbdc21.webp",
     "tags": [
       "Web",
@@ -320,7 +320,7 @@
     "archiveNo": 2,
     "title": "3Dカートゲーム（マリオカート風）",
     "category": "game",
-    "summary": "スマホでも遊べる軽快な3Dカートレース。AIとの試行錯誤から生まれました。",
+    "summary": "スマホでも遊べる、軽快な3Dカートレース。",
     "thumbnail": "/uploads/dc2b464b-63ee-41a0-986b-fb84b8f06f48/thumbnail-f53fb550-a025-4dcb-8c98-d6e75b9588e2.webp",
     "tags": [
       "3D",
@@ -345,7 +345,7 @@
     "archiveNo": 1,
     "title": "よこぼ 猫の森ラン",
     "category": "game",
-    "summary": "猫のよこぼと森を駆け抜ける、カジュアルな横スクロールアクション。",
+    "summary": "猫のよこぼと森を駆け抜けるアクションゲーム.",
     "thumbnail": "/uploads/323c30ae-d25a-4ef8-b647-117e2b17f933/thumbnail-3bca667d-00ab-4b42-9424-d30dd8a46e3b.webp",
     "tags": [
       "アクション",
