@@ -1,5 +1,41 @@
 [
   {
+    "archiveNo": 19,
+    "title": "XRD Playground",
+    "category": "tool",
+    "summary": "結晶にX線を当て、ピークが立つ角度と強さをシミュレーションで学ぶ。",
+    "thumbnail": "https://yokobo103.github.io/xrd-playground/ogp.jpg",
+    "labThumbnail": "https://yokobo103.github.io/xrd-playground/ogp.jpg",
+    "tags": [
+      "XRD",
+      "X線回折",
+      "結晶",
+      "学習ツール"
+    ],
+    "playUrl": "https://yokobo103.github.io/xrd-playground/",
+    "status": "live",
+    "featured": false,
+    "addedAt": "2026-12-19"
+  },
+  {
+    "archiveNo": 18,
+    "title": "分子の旅｜シミュレーションで感じるクロマトグラフィー",
+    "category": "tool",
+    "summary": "条件を変えながら、分子がカラムで分かれていく様子を試す。",
+    "thumbnail": "https://yokobo103.github.io/hplc-journey/ogp.jpg",
+    "labThumbnail": "https://yokobo103.github.io/hplc-journey/ogp.jpg",
+    "tags": [
+      "クロマトグラフィー",
+      "HPLC",
+      "分離",
+      "学習ツール"
+    ],
+    "playUrl": "https://yokobo103.github.io/hplc-journey/",
+    "status": "live",
+    "featured": false,
+    "addedAt": "2026-12-19"
+  },
+  {
     "archiveNo": 17,
     "title": "NMRって何を見てる？",
     "category": "tool",
@@ -18,9 +54,9 @@
   },
   {
     "archiveNo": 16,
-    "title": "旅マップ（MSシリーズ）",
+    "title": "旅するMS｜分離×イオン化×質量分離の地図",
     "category": "tool",
-    "summary": "分離・イオン化・質量分離を組み合わせた、7つのMSの旅。",
+    "summary": "分子の旅を通して、7種類のMSのしくみをたどる。",
     "tags": [
       "MS",
       "質量分析",
