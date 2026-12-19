@@ -1876,6 +1876,22 @@
   outline-offset: 3px;
 }
 
+.lab-exhibit-card__date {
+  display: block;
+  margin: -1px 0 7px;
+  color: rgba(173, 202, 216, 0.76);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.lab-exhibit-card__date span {
+  margin-right: 3px;
+  color: rgba(139, 211, 229, 0.82);
+}
+
 .lab-exhibit-card__summary {
   display: -webkit-box;
   overflow: hidden;
@@ -2285,6 +2301,11 @@
   line-height: 1.3;
 }
 
+.lab-exhibit-card--compact .lab-exhibit-card__date {
+  margin-bottom: 5px;
+  font-size: 0.62rem;
+}
+
 .lab-exhibit-card--compact .lab-exhibit-card__summary {
   font-size: 0.74rem;
   line-height: 1.42;
@@ -2350,6 +2371,11 @@
   .lab-exhibit-card--compact .lab-exhibit-card__title {
     margin-bottom: 4px;
     font-size: 0.78rem;
+  }
+
+  .lab-exhibit-card--compact .lab-exhibit-card__date {
+    margin-bottom: 4px;
+    font-size: 0.58rem;
   }
 
   .lab-exhibit-card--compact .lab-exhibit-card__summary {
