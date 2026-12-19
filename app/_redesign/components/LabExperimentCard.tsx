@@ -8,6 +8,7 @@ type LabExperimentCardProps = {
 
 export function LabExperimentCard({ experiment, size = "compact" }: LabExperimentCardProps) {
   const logCount = getRelatedLogSlugs(experiment.id).length;
+  const formattedDate = experiment.addedAt?.replaceAll("-", ".");
 
   return (
     <article className={`lab-exhibit-card lab-exhibit-card--${size}`}>
@@ -18,6 +19,11 @@ export function LabExperimentCard({ experiment, size = "compact" }: LabExperimen
         <h3 className="lab-exhibit-card__title">
           <a href={experiment.href} target="_blank" rel="noreferrer">{experiment.title}</a>
         </h3>
+        {formattedDate ? (
+          <time className="lab-exhibit-card__date" dateTime={experiment.addedAt}>
+            <span>初回公開</span> {formattedDate}
+          </time>
+        ) : null}
         <p className="lab-exhibit-card__summary">{experiment.summary}</p>
         <div className="lab-exhibit-card__actions">
           <a className="lab-exhibit-card__launch" href={experiment.href} target="_blank" rel="noreferrer">
