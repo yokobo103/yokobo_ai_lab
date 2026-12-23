@@ -1,21 +1,20 @@
 [
   {
     "id": "20261223-nmr-playground",
+    "logNumber": 51,
     "title": "ぐるぐる回る水素を眺めていたら、見たいものがわかった。",
     "summary": "水素は６個なのに、グラフの線は８本。所長が水素のまわりを自分で変えてみたくなったところから、NMRの教材ができるまで。",
     "author": "dr-yokobo",
     "coAuthor": "nyabitto",
-    "logCategory": "開発ログ",
     "experimentResult": "４本の線を見やすくするために１本にまとめたら、今度はその４本が気になってきたぞ。",
     "resultStatus": "researching",
     "category": "AIしくみあそび",
     "categories": [
       "AIしくみあそび"
     ],
-    "status": "draft",
+    "status": "public",
     "pinned": false,
-    "weeklyPickup": false,
-    "archivePickup": false,
+    "logCategory": "開発ログ",
     "tags": [
       "NMR",
       "核磁気共鳴",
@@ -40,7 +39,8 @@
       }
     ],
     "createdAt": "2026-12-23T00:00:00.000+09:00",
-    "updatedAt": "2026-12-23T09:02:44.255Z"
+    "publishedAt": "2026-12-23T22:10:11.390Z",
+    "updatedAt": "2026-12-23T22:10:11.390Z"
   },
   {
     "id": "20261220-xrd-playground",
