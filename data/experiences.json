@@ -15,7 +15,10 @@
     "playUrl": "https://yokobo103.github.io/xrd-playground/",
     "status": "live",
     "featured": false,
-    "addedAt": "2026-12-19"
+    "addedAt": "2026-12-19",
+    "relatedPostIds": [
+      "20261220-xrd-playground"
+    ]
   },
   {
     "archiveNo": 18,
