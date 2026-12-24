@@ -33,7 +33,10 @@
     "playUrl": "https://yokobo103.github.io/hplc-journey/",
     "status": "live",
     "featured": false,
-    "addedAt": "2026-12-19"
+    "addedAt": "2026-12-19",
+    "relatedPostIds": [
+      "20261222-hplc-journey"
+    ]
   },
   {
     "archiveNo": 17,
