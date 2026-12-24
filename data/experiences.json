@@ -53,7 +53,10 @@
     "status": "live",
     "featured": false,
     "addedAt": "2026-12-18",
-    "thumbnail": "/uploads/nmr-playground/thumbnail.webp"
+    "thumbnail": "/uploads/nmr-playground/thumbnail.webp",
+    "relatedPostIds": [
+      "20261223-nmr-playground"
+    ]
   },
   {
     "archiveNo": 16,
