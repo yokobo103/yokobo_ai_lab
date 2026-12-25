@@ -1,5 +1,23 @@
 [
   {
+    "archiveNo": 20,
+    "title": "つなげてつくれ！分子パズル",
+    "category": "tool",
+    "summary": "原子の余った手をつないで分子を作る、全50問のパズル。完成すると本当の形の3Dで回せて、作った分子は図鑑に集まる。",
+    "thumbnail": "https://yokobo103.github.io/molecule-puzzle/ogp.jpg",
+    "labThumbnail": "https://yokobo103.github.io/molecule-puzzle/ogp.jpg",
+    "tags": [
+      "分子",
+      "化学結合",
+      "パズル",
+      "学習ツール"
+    ],
+    "playUrl": "https://yokobo103.github.io/molecule-puzzle/",
+    "status": "live",
+    "featured": false,
+    "addedAt": "2026-12-25"
+  },
+  {
     "archiveNo": 19,
     "title": "XRD Playground",
     "category": "tool",
