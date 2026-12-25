@@ -11,7 +11,7 @@ const exhibitShelves = [
     id: "learn",
     title: "学ぶ装置",
     description: "科学のしくみを、触って試して学ぼう。",
-    experimentIds: ["DEST-017", "DEST-019", "DEST-018", "DEST-016", "DEST-015", "DEST-013"],
+    experimentIds: ["DEST-020", "DEST-017", "DEST-019", "DEST-018", "DEST-016", "DEST-015", "DEST-013"],
     size: "learning" as const,
   },
   {
